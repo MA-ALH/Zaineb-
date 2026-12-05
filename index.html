@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday, Zaineb! ❤️</title>
+  <!-- Google Fonts for luxury calligraphy & clean editorial typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Floating Petals, Roses & Hearts Background Layer -->
+  <div id="floating-elements" aria-hidden="true"></div>
+
+  <!-- Hidden YouTube Player Container (Audio-focused) -->
+  <div class="youtube-hidden-wrapper" aria-hidden="true">
+    <div id="youtube-player"></div>
+  </div>
+
+  <!-- Floating Music Control Bar (appears after opening surprise) -->
+  <div id="music-bar" class="music-bar hidden">
+    <div class="music-info">
+      <span class="music-icon">🎵</span>
+      <span id="music-status">Playing: Happy Birthday To My Sister</span>
+    </div>
+    <button id="music-toggle-btn" class="music-btn" type="button">
+      ▶ Play Music
+    </button>
+  </div>
+
+  <!-- SCREEN 1: INTRO / OPENING CURTAIN -->
+  <section id="intro-screen" class="intro-screen">
+    <div class="gold-frame">
+      <div class="corner-rose top-left">🌹</div>
+      <div class="corner-rose top-right">🌹</div>
+      <div class="corner-rose bottom-left">🌹</div>
+      <div class="corner-rose bottom-right">🌹</div>
+
+      <p class="subtitle-top">A Special Birthday Gift For My Big Sister</p>
+      <h1 class="happy-title">Happy Birthday</h1>
+
+      <!-- Decorative Zigzag Animated Name + Roses -->
+      <div class="name-showcase">
+        <span class="side-flower">🌺</span>
+        <h2 id="zaineb-zigzag" class="zaineb-name" aria-label="Zaineb"></h2>
+        <span class="side-flower">🌺</span>
+      </div>
+
+      <p class="intro-hint">I made something special just for you...</p>
+
+      <button id="open-surprise-btn" class="open-btn" type="button">
+        <span class="btn-sparkle">✨</span>
+        Open Your Surprise
+        <span class="btn-heart">❤️</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- SCREEN 2: MAIN SURPRISE CONTENT -->
+  <main id="surprise-content" class="surprise-content hidden">
+    <!-- Hero Header -->
+    <header class="hero-header">
+      <div class="crown-divider">👑 🌹 👑</div>
+      <p class="hero-kicker">Celebrating The Best Sister In The World</p>
+      <h1 class="hero-title">Happy Birthday, <span class="gold-script">Zaineb</span>!</h1>
+      <div class="zigzag-ribbon">
+        <span>🌹</span><span>✨</span><span>❤️</span><span>✨</span><span>🌹</span>
+      </div>
+    </header>
+
+    <!-- Heartfelt Letter Section -->
+    <section class="letter-section">
+      <div class="luxury-card letter-card">
+        <div class="card-ornament">❦ 🌹 ❦</div>
+        <div class="letter-body">
+          <p class="letter-greeting">Happy Birthday, Zaineb! ❤️🌹</p>
+
+          <p>To my beautiful sister,</p>
+
+          <p>Happy Birthday to one of the most special people in my life. I don’t think words will ever be enough to explain how much you mean to me.</p>
+
+          <p>You are not just my big sister. You are like a second mother to me, someone who has always been there, someone I look up to, and someone whose love and kindness will always have a special place in my heart.</p>
+
+          <p>Ever since you left home, everything has felt different. The house doesn’t feel the same anymore. It’s quieter, emptier, and sometimes it feels like a part of it is missing. Your presence, your voice, your laughter, and even the little things you used to do are deeply missed. I never realized how much life you brought into our home until you were no longer here. Honestly, home just isn’t the same without you. ❤️</p>
+
+          <p>Even though life has taken you far away and we are no longer together like before, I want you to know that distance will never change the love I have for you. I miss you more than words can say, and I wish I could be next to you today to celebrate your special day.</p>
+
+          <p>I hope this new year of your life brings you endless happiness, success, good health, beautiful memories, and everything your heart wishes for. You deserve all the love and happiness in the world.</p>
+
+          <p>Thank you for being my sister, my support, and my second mother. I am so lucky to have you in my life.</p>
+
+          <p>No matter how far apart we are, you will always have a special place in my heart.</p>
+
+          <p class="letter-highlight">I love you so much, Zaineb. Happy Birthday! ❤️</p>
+
+          <div class="letter-signature">
+            <p>With all my love,</p>
+            <p class="signature-name">Your little brother ❤️</p>
+          </div>
+        </div>
+        <div class="card-ornament bottom">❦ ❤️ ❦</div>
+      </div>
+    </section>
+
+    <!-- Large Photo Gallery Section -->
+    <section class="gallery-section">
+      <div class="section-heading">
+        <span class="section-icon">📸🌹</span>
+        <h2>Our Beautiful Memories Together</h2>
+        <p>Every picture holds a moment I treasure forever</p>
+      </div>
+
+      <!-- Photo Grid (Loaded from photos.js so every visitor sees all photos!) -->
+      <div id="photo-gallery" class="photo-gallery"></div>
+    </section>
+
+    <!-- Video Memories Section -->
+    <section class="videos-section">
+      <div class="section-heading">
+        <span class="section-icon">🎬🌹</span>
+        <h2>Special Video Memories</h2>
+        <p>Moments in motion that bring your warmth right back to us</p>
+      </div>
+
+      <!-- Video Grid (Loaded from videos.js so every visitor sees all videos!) -->
+      <div id="video-gallery" class="video-gallery"></div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="footer-roses">🌹 ❤️ 🌹</div>
+      <p>Made with endless love for <strong>Zaineb</strong></p>
+      <p class="footer-sub">Forever your little brother</p>
+    </footer>
+  </main>
+
+  <!-- Lightbox Modal for Viewing Full-Size Photos -->
+  <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true">
+    <button id="lightbox-close" class="lightbox-close" aria-label="Close photo">&times;</button>
+    <img id="lightbox-img" src="" alt="Memory with Zaineb" />
+    <p id="lightbox-caption" class="lightbox-caption"></p>
+  </div>
+
+  <!-- Photo & Video List Configurations -->
+  <script src="photos.js"></script>
+  <script src="videos.js"></script>
+  <!-- Main Interactive Logic -->
+  <script src="script.js"></script>
+</body>
+</html>
